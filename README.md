@@ -171,6 +171,8 @@ I'm deliberately working on three complementary areas:
 
 <div align="center">
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Aashutosh31&theme=0)](https://git-wrapped.com/profiles/Aashutosh31)
+
 <a href="https://github.com/Aashutosh31"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Aashutosh31&show_icons=true&hide=contribs&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7dcfff" alt="Aashutosh31's GitHub stats" /></a>
 <a href="https://github.com/Aashutosh31"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aashutosh31&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Aashutosh31's top languages" /></a>
 
