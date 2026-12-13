@@ -1,6 +1,6 @@
 # Aashutosh Bairagi
 
-I'm a third-year computer science student building full-stack software. I’m most interested in what happens when a connection drops, a request is interrupted, or a user needs to undo an action.
+I'm a third-year computer science student building full-stack software. I'm most interested in what happens when a connection drops, a request is interrupted, or a user needs to undo an action.
 
 [Portfolio](https://aashutoshbairagi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aashutosh-bairagi-559aa530b/) · [Technical writing](https://dev.to/aashutosh_bairagi_31)
 
@@ -16,7 +16,7 @@ I built a web assistant that streams replies, runs tools, and retrieves relevant
 
 ### WebChat · Real-time messaging on web and Android
 
-I built a chat app with direct messages, community channels, and voice and video rooms. The web and Android apps share a backend, and Redis Pub/Sub relays Socket.IO events between server instances.
+I built a chat app with direct messages, community channels, and voice and video rooms. Web and Android share one backend and use the same Socket.IO reconnect logic to retry dropped connections. Redis Pub/Sub relays events between server instances.
 
 I tested public chat and DMs between desktop and Android, including sending after reopening the Android app.
 
