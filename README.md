@@ -1,6 +1,6 @@
 # Aashutosh Bairagi
 
-I'm a **third-year computer science student** building full-stack software. I’m most interested in what happens when a connection drops, a request is interrupted, or a user needs to undo an action.
+I'm a third-year computer science student building full-stack software. I’m most interested in what happens when a connection drops, a request is interrupted, or a user needs to undo an action.
 
 [Portfolio](https://aashutoshbairagi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aashutosh-bairagi-559aa530b/) · [Technical writing](https://dev.to/aashutosh_bairagi_31)
 
@@ -8,7 +8,7 @@ I'm a **third-year computer science student** building full-stack software. I’
 
 ### ARC-AI · Streaming AI assistant
 
-I built a web assistant that streams replies, runs tools, and retrieves relevant conversation context. I worked on making **interrupted turns recoverable**: ARC-AI reserves a reply ID before saving, so reopening a conversation can recover an already-saved answer without duplicating it. The job scheduler also lets users preview a schedule before creating it.
+I built a web assistant that streams replies, runs tools, and retrieves relevant conversation context. I worked on making interrupted turns recoverable: ARC-AI reserves a reply ID before saving, so reopening a conversation can recover an already-saved answer without duplicating it. The job scheduler also lets users preview a schedule before creating it.
 
 **Stack:** React, Node.js, MongoDB, Socket.IO
 
@@ -16,7 +16,7 @@ I built a web assistant that streams replies, runs tools, and retrieves relevant
 
 ### WebChat · Real-time messaging on web and Android
 
-I built a chat app with direct messages, community channels, and voice and video rooms. **Redis Pub/Sub relays Socket.IO events between server instances.** The Capacitor Android app shares the web backend; I tested public chat and DMs between desktop and Android, including sending after reopening the app.
+I built a chat app with direct messages, community channels, and voice and video rooms. Redis Pub/Sub relays Socket.IO events between server instances. The Capacitor Android app shares the web backend; I tested public chat and DMs between desktop and Android, including sending after reopening the app.
 
 **Stack:** React, TypeScript, Node.js, Socket.IO, Redis, LiveKit, Capacitor
 
@@ -24,7 +24,7 @@ I built a chat app with direct messages, community channels, and voice and video
 
 ### Review Cleaner · Review-first cleanup for Omarchy Linux
 
-I built an Omarchy plugin that shows what a cleanup will remove before it runs. The backend **checks that reviewed targets still match before deleting them**, and the test harness uses an isolated home directory to exercise cleanup without touching personal files.
+I built an Omarchy plugin that shows what a cleanup will remove before it runs. The backend checks that reviewed targets still match before deleting them, and the test harness uses an isolated home directory to exercise cleanup without touching personal files.
 
 **Stack:** QML, Bash, Linux
 
