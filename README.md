@@ -16,7 +16,9 @@ I built a web assistant that streams replies, runs tools, and retrieves relevant
 
 ### WebChat · Real-time messaging on web and Android
 
-I built a chat app with direct messages, community channels, and voice and video rooms. Redis Pub/Sub relays Socket.IO events between server instances. The Capacitor Android app shares the web backend; I tested public chat and DMs between desktop and Android, including sending after reopening the app.
+I built a chat app with direct messages, community channels, and voice and video rooms. The web and Android apps share a backend, and Redis Pub/Sub relays Socket.IO events between server instances.
+
+I tested public chat and DMs between desktop and Android, including sending after reopening the Android app.
 
 **Stack:** React, TypeScript, Node.js, Socket.IO, Redis, LiveKit, Capacitor
 
@@ -32,5 +34,5 @@ I built an Omarchy plugin that shows what a cleanup will remove before it runs. 
 
 ## More work
 
-- [Bulk Delete for ChatGPT](https://github.com/Aashutosh31/bulk-delete-for-chatgpt): Open-source extension for deleting only the conversations you select. [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/bulk-delete-for-chatgpt/)
+- [Bulk Delete for ChatGPT](https://github.com/Aashutosh31/bulk-delete-for-chatgpt): Published Firefox extension for selecting and deleting ChatGPT conversations in bulk. It previews the batch and requires confirmation before deleting. Reached 31 active users (Dec 2026). [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/bulk-delete-for-chatgpt/)
 - [Receipts](https://github.com/Aashutosh31/receipts-app): Flutter accountability app with local SQLite storage and Supabase sync.
