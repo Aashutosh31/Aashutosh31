@@ -32,7 +32,15 @@ I built an Omarchy plugin that shows what a cleanup will remove before it runs. 
 
 [Source and documentation](https://github.com/Aashutosh31/omarchy-review-cleaner)
 
+### Bulk Delete for ChatGPT · Firefox extension
+
+I built a Firefox extension for selecting and deleting ChatGPT conversations in bulk. It starts with a preview and asks users to type the number of selected chats before sending any deletion requests. It runs on chatgpt.com without telemetry or a separate backend.
+
+Reached 31 active users (December 2026, Mozilla developer dashboard).
+
+[Source](https://github.com/Aashutosh31/bulk-delete-for-chatgpt) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-delete-for-chatgpt/)
+
 ## More work
 
-- [Bulk Delete for ChatGPT](https://github.com/Aashutosh31/bulk-delete-for-chatgpt): Published Firefox extension for selecting and deleting ChatGPT conversations in bulk. It previews the batch and requires confirmation before deleting. Reached 31 active users (Dec 2026). [Firefox listing](https://addons.mozilla.org/en-US/firefox/addon/bulk-delete-for-chatgpt/)
-- [Receipts](https://github.com/Aashutosh31/receipts-app): Flutter accountability app with local SQLite storage and Supabase sync.
+- Smart Attendance · Attendance dashboards and role-based APIs for students, faculty, and administrators. [Frontend](https://github.com/Aashutosh31/smart-attendance-frontend) · [Backend](https://github.com/Aashutosh31/smart-attendance-backend)
+- [Omarchy Guard](https://github.com/Aashutosh31/omarchy-guard) · Local system health and security dashboard for the Omarchy bar.
