@@ -2,7 +2,9 @@
 
 I'm a third-year computer science student building full-stack software. I'm most interested in what happens when a connection drops, a request is interrupted, or a user needs to undo an action.
 
-[Portfolio](https://aashutoshbairagi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aashutosh-bairagi-559aa530b/) · [Technical writing](https://dev.to/aashutosh_bairagi_31)
+[Portfolio](https://aashutoshbairagi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aashutosh-bairagi-559aa530b/) · [Resume](https://aashutoshbairagi.vercel.app/resume) · [Email](mailto:aashutosh.bairagi05@gmail.com)
+
+[Technical writing](https://dev.to/aashutosh_bairagi_31)
 
 ## Selected projects
 
