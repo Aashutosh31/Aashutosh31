@@ -24,7 +24,7 @@ I tested public chat and DMs between desktop and Android, including sending afte
 
 **Stack:** React, TypeScript, Node.js, Socket.IO, Redis, LiveKit, Capacitor
 
-[System design and API docs](https://github.com/Aashutosh31/webchat-system-design) · [Android release](https://github.com/Aashutosh31/webchat-system-design/releases/latest)
+[System design and API docs](https://github.com/Aashutosh31/webchat-system-design) · [Android release](https://github.com/Aashutosh31/webchat-system-design/releases/latest) · [Live demo](https://webchat.qzz.io)
 
 ### Review Cleaner · Review-first cleanup for Omarchy Linux
 
