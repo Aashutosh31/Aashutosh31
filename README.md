@@ -38,7 +38,7 @@ I built an Omarchy plugin that shows what a cleanup will remove before it runs. 
 
 I built a Firefox extension for selecting and deleting ChatGPT conversations in bulk. It starts with a preview and asks users to type the number of selected chats before sending any deletion requests. It runs on chatgpt.com without telemetry or a separate backend.
 
-Reached 31 active users (December 2026, Mozilla developer dashboard).
+Reached 44 active users (December 2026, Mozilla developer dashboard).
 
 [Source](https://github.com/Aashutosh31/bulk-delete-for-chatgpt) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-delete-for-chatgpt/)
 
